@@ -8,3 +8,4 @@
 - [ ] The parser should run periodically without human intervention.
 - [ ] CI should be configured and implemented.
 - [ ] Tests should cover at least 75% of the base code.
+- [ ] The parliamentarians list should not request the server every time the page is reloaded.
