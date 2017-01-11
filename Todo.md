@@ -5,4 +5,4 @@
 - [ ] Parliamentarians list should work even when is not possible update the data from the server. (Use localStorage or another solution)
 - [ ] Parliamentarians list should include the senators. (Currently just the deputies are included)
 - [ ] Pagination should be responsive. (Currently just a half of the pagination is shown in small screens)
-
+- [ ] The parser should run periodically without human intervention.
