@@ -1,0 +1,8 @@
+# Sprint 1
+
+- [x] Search should work with fullName of deputies. (Currently just works with the political name)
+- [ ] Parliamentarians list should have filters to party and state. (None implemented yet)
+- [ ] Parliamentarians list should work even when is not possible update the data from the server. (Use localStorage or another solution)
+- [ ] Parliamentarians list should include the senators. (Currently just the deputies are included)
+- [ ] Pagination should be responsive. (Currently just a half of the pagination is shown in small screens)
+
